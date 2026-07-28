@@ -1,0 +1,29 @@
+[
+  {
+    "method": "Get",
+    "path": "/user/2",
+    "framework": "custom",
+    "source": "custom",
+    "line": 0,
+    "hit_count": 4,
+    "base_url": "http://localhost:3000"
+  },
+  {
+    "method": "Get",
+    "path": "/user/?name=John",
+    "framework": "custom",
+    "source": "custom",
+    "line": 0,
+    "hit_count": 1,
+    "base_url": "http://localhost:3000"
+  },
+  {
+    "method": "Delete",
+    "path": "/user/1",
+    "framework": "custom",
+    "source": "custom",
+    "line": 0,
+    "hit_count": 3,
+    "base_url": "http://localhost:3000"
+  }
+]
