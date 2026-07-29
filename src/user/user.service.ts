@@ -1,4 +1,4 @@
-import { Injectable } from '@nestjs/common';
+import { Injectable, NotFoundException } from '@nestjs/common';
 import { UserLogger } from './user.logger';
 
 interface User {
@@ -22,7 +22,9 @@ export class UserService {
   }
 
   getUserById(id: number): User | undefined {
-    return this.users.find((user) => user.id === +id);
+    const user = this.users.find((user) => user.id === +id);
+    if (!user) throw new NotFoundException(`User with id ${id} not found`);
+    return user;
   }
 
   createUser(name: string): User {
